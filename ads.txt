@@ -1,4 +1,4 @@
-google.com, pub-5548604604447386, DIRECT, f08c47fec0942fa0
+google.com, pub-2019315197997161, DIRECT, f08c47fec0942fa0
 
 wgplayer.com, WGA5436899497, DIRECT
 #WG ADX			
